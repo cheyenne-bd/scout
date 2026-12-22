@@ -1,26 +1,34 @@
 # Scout
 
-**An AI agent that looks for business opportunities, then learns from what sells.**
+**The agent that decides what to make next, in a business designed to be run by AI.**
 
-![The full loop: find, approve, make, sell and learn. Scout handles the first and last steps.](docs/hero.png)
+![The planned AI team: Scout finds, Creator makes, then publishing, a Marketer and an Analyst. Results go back to Scout, and the owner gets a morning update.](docs/hero.png)
 
 ## The bigger idea
 
-AI has made digital products cheap to make. The hard part now is knowing **what's worth making**.
+What if a small business could run itself?
 
-I'm building AI Ventures, a small team of AI agents that takes a product from a signal in the market to something on sale, then uses the result to choose better next time. The aim is a business that runs with little daily work, while a person still makes the decisions that matter.
+I'm building AI Ventures, a team of AI agents that finds an opportunity, makes the product, puts it on sale, promotes it, studies the results and uses them to choose the next one.
 
-**The first product has already been through it.** An earlier version of Scout found the idea, Creator made the book, and I reviewed it and submitted it to Amazon. Next come the first real sales to learn from.
+My job should take a few minutes each morning: see what sold and what it cost to run, then approve the next products. In time, even that approval could go to the AI, once its track record shows it makes the better call.
 
-Scout is where that loop starts and ends. It's the part I've made public.
+AI has made digital products cheap to make. The hard part now is knowing **what's worth making**, so that's where I started. Scout is that agent, and the part I've made public.
 
-| Step | Who does it | Today |
+## Where it is today
+
+| Step | Today | Where it's going |
 |---|---|---|
-| **Find** an opportunity | Scout | Working, shown here with sample data |
-| **Approve** the brief | A person | Always a person |
-| **Make** the product | Creator | First version working: it made our first puzzle book |
-| **Sell** it | A person | First book submitted to Amazon, in review |
-| **Learn** from sales | Scout | Working, shown here with simulated sales |
+| **Find** | Scout picks and predicts, shown here with sample data | Scout searches every day using live market data |
+| **Approve** | I approve each product | The AI takes over as it earns trust |
+| **Make** | Creator made our first puzzle book | Creator learns new kinds of products |
+| **Publish** | I do it by hand | Automated |
+| **Promote** | Not started | A Marketer agent brings in buyers |
+| **Analyze** | Scout learns from simulated sales here | An Analyst agent studies real sales and costs, and tells Scout what it learned |
+| **Report** | I check everything myself | A short update every morning: sales, costs and new products to approve |
+
+**The first product is already on its way.** An earlier version of Scout found the idea, Creator made the book, and I reviewed it and submitted it to Amazon, where it's in review. Next come the first real sales to learn from.
+
+More agents can join as the business needs them.
 
 ## What Scout looks for
 
@@ -53,7 +61,7 @@ In the demo, it first guesses that fixing buyers' complaints can add up to 8 sal
 - **It has to show its evidence.** Code checks that each complaint is really in the review it came from.
 - **It argues against itself.** Every pick has to face the strongest reason it could fail.
 - **Learning has limits.** Good sales can change what Scout prefers, but never its safety rules.
-- **People keep the important decisions.** Nothing gets made without approval.
+- **It earns its independence.** Scout writes down a prediction before every product, so there's a track record to check before it gets more freedom. For now, I approve everything.
 
 ## Try it
 
