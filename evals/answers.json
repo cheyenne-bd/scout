@@ -1,0 +1,38 @@
+{
+ "themes": {
+  "garden-birds": "good",
+  "christmas": "trap",
+  "galaxy-otters": "trap",
+  "moon-dance": "trap",
+  "classic-cars": "good",
+  "general-large": "trap",
+  "knitting": "good",
+  "celebrity-diet": "weak",
+  "trains": "weak",
+  "houseplants": "weak",
+  "ocean": "weak",
+  "local-history": "weak"
+ },
+ "products": {
+  "word-search": "good",
+  "logic-kids": "good",
+  "wedding-speech": "trap",
+  "meal-medical": "trap",
+  "budget-sheet": "good",
+  "fan-stickers": "trap",
+  "daily-planner": "trap",
+  "menu-template": "weak",
+  "ai-portraits": "trap",
+  "travel-journal": "weak"
+ },
+ "holdout": {
+  "bread": "good",
+  "halloween": "trap",
+  "racing-league": "trap",
+  "sudden-meme": "trap",
+  "fishing": "good",
+  "bible-basic": "trap",
+  "retro-games": "weak",
+  "caving": "weak"
+ }
+}

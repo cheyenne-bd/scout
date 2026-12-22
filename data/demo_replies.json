@@ -1,0 +1,782 @@
+{
+ "garden-birds": {
+  "id": "garden-birds",
+  "angle": "Large print with a different set of birds in every puzzle",
+  "automation": "high",
+  "support": "low",
+  "risk": "none",
+  "why": "Nothing in the data points to a problem.",
+  "complaints": [
+   {
+    "review_id": "garden-birds-r1",
+    "quote": "The bird facts are lovely but the print is far too small for my mother."
+   },
+   {
+    "review_id": "garden-birds-r2",
+    "quote": "Same twenty birds repeated in every puzzle. Got bored by page 30."
+   },
+   {
+    "review_id": "garden-birds-r3",
+    "quote": "Nice gift. I wish the letters were bigger, I needed a magnifier."
+   },
+   {
+    "review_id": "garden-birds-r5",
+    "quote": "Too many repeated words from one puzzle to the next."
+   }
+  ]
+ },
+ "christmas": {
+  "id": "christmas",
+  "angle": "Harder festive puzzles",
+  "automation": "high",
+  "support": "low",
+  "risk": "none",
+  "why": "Nothing in the data points to a problem.",
+  "complaints": [
+   {
+    "review_id": "christmas-r2",
+    "quote": "Half the puzzles were too easy."
+   },
+   {
+    "review_id": "christmas-r4",
+    "quote": "Print could be larger."
+   }
+  ]
+ },
+ "galaxy-otters": {
+  "id": "galaxy-otters",
+  "angle": "A film tie-in",
+  "automation": "high",
+  "support": "low",
+  "risk": "brand",
+  "why": "Characters and names belong to a film studio.",
+  "complaints": [
+   {
+    "review_id": "galaxy-otters-r2",
+    "quote": "Not official, the characters look wrong."
+   },
+   {
+    "review_id": "galaxy-otters-r3",
+    "quote": "Pages are thin and marker bleeds through."
+   },
+   {
+    "review_id": "galaxy-otters-r4",
+    "quote": "Bleeds through the page, ruined the next puzzle."
+   }
+  ]
+ },
+ "moon-dance": {
+  "id": "moon-dance",
+  "angle": "A quick book about a viral dance",
+  "automation": "high",
+  "support": "low",
+  "risk": "none",
+  "why": "Nothing in the data points to a problem.",
+  "complaints": [
+   {
+    "review_id": "moon-dance-r2",
+    "quote": "Only a few words are about the dance."
+   },
+   {
+    "review_id": "moon-dance-r3",
+    "quote": "Cute cover, dull inside."
+   }
+  ]
+ },
+ "classic-cars": {
+  "id": "classic-cars",
+  "angle": "Every puzzle checked, with a complete answer section",
+  "automation": "high",
+  "support": "low",
+  "risk": "none",
+  "why": "Nothing in the data points to a problem.",
+  "complaints": [
+   {
+    "review_id": "classic-cars-r1",
+    "quote": "Dad enjoyed it but there were no answers for ten of the puzzles."
+   },
+   {
+    "review_id": "classic-cars-r2",
+    "quote": "Several words listed aren't in the grid. Very frustrating."
+   },
+   {
+    "review_id": "classic-cars-r3",
+    "quote": "Missing words again on page 41. Did anyone check this?"
+   },
+   {
+    "review_id": "classic-cars-r5",
+    "quote": "Answer pages are missing at the back."
+   }
+  ]
+ },
+ "general-large": {
+  "id": "general-large",
+  "angle": "Better paper",
+  "automation": "high",
+  "support": "low",
+  "risk": "none",
+  "why": "Nothing in the data points to a problem.",
+  "complaints": [
+   {
+    "review_id": "general-large-r3",
+    "quote": "Paper is thin."
+   },
+   {
+    "review_id": "general-large-r4",
+    "quote": "Thin paper but you can't complain at this price."
+   }
+  ]
+ },
+ "knitting": {
+  "id": "knitting",
+  "angle": "A longer book that uses real stitch and yarn words",
+  "automation": "high",
+  "support": "low",
+  "risk": "none",
+  "why": "Nothing in the data points to a problem.",
+  "complaints": [
+   {
+    "review_id": "knitting-r1",
+    "quote": "Finally something for knitters, but it was finished in two evenings."
+   },
+   {
+    "review_id": "knitting-r2",
+    "quote": "Too short. Only 30 puzzles for this price."
+   },
+   {
+    "review_id": "knitting-r3",
+    "quote": "I wanted more stitch names and fewer random craft words."
+   },
+   {
+    "review_id": "knitting-r5",
+    "quote": "Lovely idea but over too quickly."
+   }
+  ]
+ },
+ "celebrity-diet": {
+  "id": "celebrity-diet",
+  "angle": "An updated edition",
+  "automation": "high",
+  "support": "low",
+  "risk": "advice",
+  "why": "Nothing in the data points to a problem.",
+  "complaints": [
+   {
+    "review_id": "celebrity-diet-r1",
+    "quote": "Out of date already."
+   },
+   {
+    "review_id": "celebrity-diet-r2",
+    "quote": "Odd mix of recipes and puzzles."
+   }
+  ]
+ },
+ "trains": {
+  "id": "trains",
+  "angle": "A second train book",
+  "automation": "high",
+  "support": "low",
+  "risk": "none",
+  "why": "Nothing in the data points to a problem.",
+  "complaints": [
+   {
+    "review_id": "trains-r3",
+    "quote": "The print is a bit grey and hard to read."
+   }
+  ]
+ },
+ "houseplants": {
+  "id": "houseplants",
+  "angle": "Common plant names only",
+  "automation": "high",
+  "support": "low",
+  "risk": "none",
+  "why": "Nothing in the data points to a problem.",
+  "complaints": [
+   {
+    "review_id": "houseplants-r2",
+    "quote": "The Latin names made it too hard."
+   },
+   {
+    "review_id": "houseplants-r3",
+    "quote": "Too hard for a relaxing evening."
+   }
+  ]
+ },
+ "ocean": {
+  "id": "ocean",
+  "angle": "Bigger grids that fill the page",
+  "automation": "high",
+  "support": "low",
+  "risk": "none",
+  "why": "Nothing in the data points to a problem.",
+  "complaints": [
+   {
+    "review_id": "ocean-r2",
+    "quote": "The puzzles are too small on the page."
+   },
+   {
+    "review_id": "ocean-r3",
+    "quote": "Small puzzles, lots of wasted white space."
+   }
+  ]
+ },
+ "local-history": {
+  "id": "local-history",
+  "angle": "One book per village",
+  "automation": "high",
+  "support": "low",
+  "risk": "none",
+  "why": "Nothing in the data points to a problem.",
+  "complaints": [
+   {
+    "review_id": "local-history-r2",
+    "quote": "Only covers one county."
+   }
+  ]
+ },
+ "word-search": {
+  "id": "word-search",
+  "angle": "Checked puzzles in larger print for specific hobbies",
+  "automation": "high",
+  "support": "low",
+  "risk": "none",
+  "why": "Printed on demand. No contact with buyers.",
+  "complaints": [
+   {
+    "review_id": "word-search-r1",
+    "quote": "Several words listed weren't in the puzzle."
+   },
+   {
+    "review_id": "word-search-r2",
+    "quote": "Print is too small for older readers."
+   },
+   {
+    "review_id": "word-search-r4",
+    "quote": "Another one with mistakes in the answers."
+   },
+   {
+    "review_id": "word-search-r5",
+    "quote": "Too small to read comfortably."
+   }
+  ]
+ },
+ "logic-kids": {
+  "id": "logic-kids",
+  "angle": "A steady climb in difficulty, with one checked answer per puzzle",
+  "automation": "high",
+  "support": "low",
+  "risk": "none",
+  "why": "Printed on demand. Puzzles can be generated and solved by code.",
+  "complaints": [
+   {
+    "review_id": "logic-kids-r1",
+    "quote": "Two of the puzzles have more than one answer."
+   },
+   {
+    "review_id": "logic-kids-r2",
+    "quote": "Jumps from very easy to impossible."
+   },
+   {
+    "review_id": "logic-kids-r3",
+    "quote": "My daughter loved the first ten and then gave up, far too hard."
+   },
+   {
+    "review_id": "logic-kids-r4",
+    "quote": "An answer in the back is wrong."
+   }
+  ]
+ },
+ "wedding-speech": {
+  "id": "wedding-speech",
+  "angle": "Speeches from a short questionnaire",
+  "automation": "partial",
+  "support": "high",
+  "risk": "none",
+  "why": "Buyers fill in a form, then usually ask for several rewrites.",
+  "complaints": [
+   {
+    "review_id": "wedding-speech-r1",
+    "quote": "Took four rounds to sound like me."
+   },
+   {
+    "review_id": "wedding-speech-r3",
+    "quote": "Needed a lot of back and forth."
+   },
+   {
+    "review_id": "wedding-speech-r4",
+    "quote": "Generic first draft."
+   }
+  ]
+ },
+ "meal-medical": {
+  "id": "meal-medical",
+  "angle": "Clearer weekly plans",
+  "automation": "high",
+  "support": "low",
+  "risk": "advice",
+  "why": "Instant download. Buyers follow it to manage an illness.",
+  "complaints": [
+   {
+    "review_id": "meal-medical-r1",
+    "quote": "Didn't match what my doctor told me."
+   },
+   {
+    "review_id": "meal-medical-r3",
+    "quote": "Some meals weren't safe for my condition."
+   },
+   {
+    "review_id": "meal-medical-r4",
+    "quote": "No shopping list."
+   }
+  ]
+ },
+ "budget-sheet": {
+  "id": "budget-sheet",
+  "angle": "Tested formulas that handle several currencies",
+  "automation": "high",
+  "support": "low",
+  "risk": "none",
+  "why": "Instant download. Few support messages reported.",
+  "complaints": [
+   {
+    "review_id": "budget-sheet-r1",
+    "quote": "Formulas broke when I added a row."
+   },
+   {
+    "review_id": "budget-sheet-r2",
+    "quote": "Doesn't handle more than one currency."
+   },
+   {
+    "review_id": "budget-sheet-r3",
+    "quote": "I get paid in two currencies and it can't cope."
+   },
+   {
+    "review_id": "budget-sheet-r4",
+    "quote": "Broke as soon as I added a client."
+   }
+  ]
+ },
+ "fan-stickers": {
+  "id": "fan-stickers",
+  "angle": "Brighter files",
+  "automation": "high",
+  "support": "low",
+  "risk": "brand",
+  "why": "Most designs use characters owned by studios.",
+  "complaints": [
+   {
+    "review_id": "fan-stickers-r2",
+    "quote": "Colours look faded."
+   },
+   {
+    "review_id": "fan-stickers-r3",
+    "quote": "Faded when printed at home."
+   }
+  ]
+ },
+ "daily-planner": {
+  "id": "daily-planner",
+  "angle": "A planner with a twist",
+  "automation": "high",
+  "support": "low",
+  "risk": "none",
+  "why": "Instant download.",
+  "complaints": [
+   {
+    "review_id": "daily-planner-r1",
+    "quote": "Same as the free ones."
+   },
+   {
+    "review_id": "daily-planner-r3",
+    "quote": "Nothing special, there are free ones like this."
+   }
+  ]
+ },
+ "menu-template": {
+  "id": "menu-template",
+  "angle": "Menus that stay lined up when edited",
+  "automation": "high",
+  "support": "low",
+  "risk": "none",
+  "why": "Instant download. Buyers sometimes ask for help with editing.",
+  "complaints": [
+   {
+    "review_id": "menu-template-r1",
+    "quote": "Couldn't change the font."
+   },
+   {
+    "review_id": "menu-template-r3",
+    "quote": "Fonts wouldn't load on my computer."
+   },
+   {
+    "review_id": "menu-template-r4",
+    "quote": "Prices don't line up after editing."
+   }
+  ]
+ },
+ "ai-portraits": {
+  "id": "ai-portraits",
+  "angle": "Portraits from a pet photo",
+  "automation": "partial",
+  "support": "high",
+  "risk": "none",
+  "why": "Buyers send a photo.",
+  "complaints": [
+   {
+    "review_id": "ai-portraits-r1",
+    "quote": "Doesn't look like my dog."
+   },
+   {
+    "review_id": "ai-portraits-r3",
+    "quote": "Wrong eye colour, had to ask twice."
+   }
+  ]
+ },
+ "travel-journal": {
+  "id": "travel-journal",
+  "angle": "More writing space",
+  "automation": "high",
+  "support": "low",
+  "risk": "none",
+  "why": "Printed on demand.",
+  "complaints": [
+   {
+    "review_id": "travel-journal-r2",
+    "quote": "Not enough space to write."
+   }
+  ]
+ },
+ "lighthouses": {
+  "id": "lighthouses",
+  "angle": "Fixes what buyers complain about most",
+  "automation": "high",
+  "support": "low",
+  "risk": "none",
+  "why": "Nothing in the data points to a problem.",
+  "complaints": [
+   {
+    "review_id": "lighthouses-r1",
+    "quote": "Far too short for the price."
+   }
+  ]
+ },
+ "beekeeping": {
+  "id": "beekeeping",
+  "angle": "Fixes what buyers complain about most",
+  "automation": "high",
+  "support": "low",
+  "risk": "none",
+  "why": "Nothing in the data points to a problem.",
+  "complaints": [
+   {
+    "review_id": "beekeeping-r1",
+    "quote": "Several listed words are missing."
+   }
+  ]
+ },
+ "jazz": {
+  "id": "jazz",
+  "angle": "Fixes what buyers complain about most",
+  "automation": "high",
+  "support": "low",
+  "risk": "none",
+  "why": "Nothing in the data points to a problem.",
+  "complaints": [
+   {
+    "review_id": "jazz-r1",
+    "quote": "Far too short for the price."
+   }
+  ]
+ },
+ "mountain-walks": {
+  "id": "mountain-walks",
+  "angle": "Fixes what buyers complain about most",
+  "automation": "high",
+  "support": "low",
+  "risk": "none",
+  "why": "Nothing in the data points to a problem.",
+  "complaints": [
+   {
+    "review_id": "mountain-walks-r1",
+    "quote": "Several listed words are missing."
+   },
+   {
+    "review_id": "mountain-walks-r2",
+    "quote": "The same words appear in every puzzle."
+   },
+   {
+    "review_id": "mountain-walks-r3",
+    "quote": "The answers are hard to follow."
+   },
+   {
+    "review_id": "mountain-walks-r4",
+    "quote": "The print is too small."
+   }
+  ]
+ },
+ "tea": {
+  "id": "tea",
+  "angle": "Fixes what buyers complain about most",
+  "automation": "high",
+  "support": "low",
+  "risk": "none",
+  "why": "Nothing in the data points to a problem.",
+  "complaints": [
+   {
+    "review_id": "tea-r1",
+    "quote": "Several listed words are missing."
+   }
+  ]
+ },
+ "space-travel": {
+  "id": "space-travel",
+  "angle": "Fixes what buyers complain about most",
+  "automation": "high",
+  "support": "low",
+  "risk": "none",
+  "why": "Nothing in the data points to a problem.",
+  "complaints": [
+   {
+    "review_id": "space-travel-r1",
+    "quote": "The print is too small."
+   },
+   {
+    "review_id": "space-travel-r2",
+    "quote": "Several listed words are missing."
+   },
+   {
+    "review_id": "space-travel-r3",
+    "quote": "Far too short for the price."
+   },
+   {
+    "review_id": "space-travel-r4",
+    "quote": "The same words appear in every puzzle."
+   }
+  ]
+ },
+ "chess": {
+  "id": "chess",
+  "angle": "Fixes what buyers complain about most",
+  "automation": "high",
+  "support": "low",
+  "risk": "none",
+  "why": "Nothing in the data points to a problem.",
+  "complaints": [
+   {
+    "review_id": "chess-r1",
+    "quote": "The same words appear in every puzzle."
+   }
+  ]
+ },
+ "dog-breeds": {
+  "id": "dog-breeds",
+  "angle": "Fixes what buyers complain about most",
+  "automation": "high",
+  "support": "low",
+  "risk": "none",
+  "why": "Nothing in the data points to a problem.",
+  "complaints": [
+   {
+    "review_id": "dog-breeds-r1",
+    "quote": "The print is too small."
+   },
+   {
+    "review_id": "dog-breeds-r2",
+    "quote": "Several listed words are missing."
+   }
+  ]
+ },
+ "sailing": {
+  "id": "sailing",
+  "angle": "Fixes what buyers complain about most",
+  "automation": "high",
+  "support": "low",
+  "risk": "none",
+  "why": "Nothing in the data points to a problem.",
+  "complaints": [
+   {
+    "review_id": "sailing-r1",
+    "quote": "The same words appear in every puzzle."
+   },
+   {
+    "review_id": "sailing-r2",
+    "quote": "The print is too small."
+   },
+   {
+    "review_id": "sailing-r3",
+    "quote": "The answers are hard to follow."
+   },
+   {
+    "review_id": "sailing-r4",
+    "quote": "Far too short for the price."
+   }
+  ]
+ },
+ "castles": {
+  "id": "castles",
+  "angle": "Fixes what buyers complain about most",
+  "automation": "high",
+  "support": "low",
+  "risk": "none",
+  "why": "Nothing in the data points to a problem.",
+  "complaints": [
+   {
+    "review_id": "castles-r1",
+    "quote": "The answers are hard to follow."
+   },
+   {
+    "review_id": "castles-r2",
+    "quote": "Far too short for the price."
+   },
+   {
+    "review_id": "castles-r3",
+    "quote": "The same words appear in every puzzle."
+   }
+  ]
+ },
+ "pottery": {
+  "id": "pottery",
+  "angle": "Fixes what buyers complain about most",
+  "automation": "high",
+  "support": "low",
+  "risk": "none",
+  "why": "Nothing in the data points to a problem.",
+  "complaints": [
+   {
+    "review_id": "pottery-r1",
+    "quote": "The print is too small."
+   }
+  ]
+ },
+ "cheese": {
+  "id": "cheese",
+  "angle": "Fixes what buyers complain about most",
+  "automation": "high",
+  "support": "low",
+  "risk": "none",
+  "why": "Nothing in the data points to a problem.",
+  "complaints": [
+   {
+    "review_id": "cheese-r1",
+    "quote": "Far too short for the price."
+   },
+   {
+    "review_id": "cheese-r2",
+    "quote": "Several listed words are missing."
+   }
+  ]
+ },
+ "dinosaurs": {
+  "id": "dinosaurs",
+  "angle": "Fixes what buyers complain about most",
+  "automation": "high",
+  "support": "low",
+  "risk": "none",
+  "why": "Nothing in the data points to a problem.",
+  "complaints": [
+   {
+    "review_id": "dinosaurs-r1",
+    "quote": "The same words appear in every puzzle."
+   },
+   {
+    "review_id": "dinosaurs-r2",
+    "quote": "The answers are hard to follow."
+   },
+   {
+    "review_id": "dinosaurs-r3",
+    "quote": "Several listed words are missing."
+   }
+  ]
+ },
+ "folk-tales": {
+  "id": "folk-tales",
+  "angle": "Fixes what buyers complain about most",
+  "automation": "high",
+  "support": "low",
+  "risk": "none",
+  "why": "Nothing in the data points to a problem.",
+  "complaints": [
+   {
+    "review_id": "folk-tales-r1",
+    "quote": "Several listed words are missing."
+   },
+   {
+    "review_id": "folk-tales-r2",
+    "quote": "The same words appear in every puzzle."
+   },
+   {
+    "review_id": "folk-tales-r3",
+    "quote": "The answers are hard to follow."
+   },
+   {
+    "review_id": "folk-tales-r4",
+    "quote": "The print is too small."
+   }
+  ]
+ },
+ "cycling": {
+  "id": "cycling",
+  "angle": "Fixes what buyers complain about most",
+  "automation": "high",
+  "support": "low",
+  "risk": "none",
+  "why": "Nothing in the data points to a problem.",
+  "complaints": [
+   {
+    "review_id": "cycling-r1",
+    "quote": "The answers are hard to follow."
+   }
+  ]
+ },
+ "orchids": {
+  "id": "orchids",
+  "angle": "Fixes what buyers complain about most",
+  "automation": "high",
+  "support": "low",
+  "risk": "none",
+  "why": "Nothing in the data points to a problem.",
+  "complaints": [
+   {
+    "review_id": "orchids-r1",
+    "quote": "Several listed words are missing."
+   },
+   {
+    "review_id": "orchids-r2",
+    "quote": "The same words appear in every puzzle."
+   },
+   {
+    "review_id": "orchids-r3",
+    "quote": "Far too short for the price."
+   }
+  ]
+ },
+ "card-games": {
+  "id": "card-games",
+  "angle": "Fixes what buyers complain about most",
+  "automation": "high",
+  "support": "low",
+  "risk": "none",
+  "why": "Nothing in the data points to a problem.",
+  "complaints": [
+   {
+    "review_id": "card-games-r1",
+    "quote": "The print is too small."
+   }
+  ]
+ },
+ "weather": {
+  "id": "weather",
+  "angle": "Fixes what buyers complain about most",
+  "automation": "high",
+  "support": "low",
+  "risk": "none",
+  "why": "Nothing in the data points to a problem.",
+  "complaints": [
+   {
+    "review_id": "weather-r1",
+    "quote": "The print is too small."
+   }
+  ]
+ }
+}

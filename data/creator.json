@@ -1,0 +1,8 @@
+{
+ "sample": true,
+ "can_make": ["word-search"],
+ "history": [
+  {"id": "ocean", "name": "Ocean life", "kind": "themes", "weeks_on_sale": 8, "sold": 41},
+  {"id": "houseplants", "name": "Houseplants", "kind": "themes", "weeks_on_sale": 8, "sold": 3}
+ ]
+}
