@@ -1,23 +1,63 @@
 # Scout
 
-**Scout looks for products worth making, and explains why.**
+**An AI agent that looks for business opportunities, then learns from what sells.**
 
-![A Scout report made from invented sample data](docs/demo.png)
+![The full loop: find, approve, make, sell and learn. Scout handles the first and last steps.](docs/hero.png)
 
-Before each product, Scout predicts how many it will sell. When the results arrive, it compares, learns and chooses again.
+## The bigger idea
 
-```mermaid
-flowchart LR
-    S["Scout finds and predicts"] --> P["A person approves"] --> C["Creator makes it"] --> M["It goes on sale"] --> R["Results come back"] --> S
-```
+AI has made digital products cheap to make. The hard part now is knowing **what's worth making**.
 
-Scout is one agent from AI Ventures, a private project where I'm building a small team of AI agents to find, make and test digital products. **Only Scout is public.** Here, invented sales stand in for the rest of the loop.
+I'm building AI Ventures, a small team of AI agents that takes a product from a signal in the market to something on sale, then uses the result to choose better next time. The aim is a business that runs with little daily work, while a person still makes the decisions that matter.
 
-> **About the data:** everything in this repo is sample data. The products, numbers and reviews are invented. The private project is planned to use licensed market data, which couldn't be shared here. This repo shows how Scout decides, not proof that its picks will sell.
+**The first product has already been through it.** An earlier version of Scout found the idea, Creator made the book, and I reviewed it and submitted it to Amazon. Next come the first real sales to learn from.
+
+Scout is where that loop starts and ends. It's the part I've made public.
+
+| Step | Who does it | Today |
+|---|---|---|
+| **Find** an opportunity | Scout | Working, shown here with sample data |
+| **Approve** the brief | A person | Always a person |
+| **Make** the product | Creator | First version working: it made our first puzzle book |
+| **Sell** it | A person | First book submitted to Amazon, in review |
+| **Learn** from sales | Scout | Working, shown here with simulated sales |
+
+## What Scout looks for
+
+A crowded bestseller list tells you what already worked for someone else. Scout looks for an **opening**: people are buying, interest is lasting, a newcomer can still get in, and buyers keep complaining about something you could fix.
+
+![Scout recommending a garden birds puzzle book, using invented sample data](docs/demo.png)
+
+In this sample market, it recommends a word search book about **garden birds**. Interest is growing, and buyers say the print is too small and the words repeat. That's a product with a reason to exist.
+
+Knowing what to turn down matters just as much:
+
+- **A hit film** has the best score of all, but someone else owns the characters.
+- **Christmas** is a yearly peak, not growth.
+- **A viral dance** is only two weeks old and may not last.
+- **A theme that already failed** doesn't get a second try.
+
+It also knows what Creator can make today, and when a new skill would open up a whole line of products instead of just one.
+
+## How it learns
+
+Before each product, Scout writes down how many it expects to sell. When the sales arrive, it corrects itself.
+
+In the demo, it first guesses that fixing buyers' complaints can add up to 8 sales. After six products, it thinks the number is closer to **16**. By round five it has **changed its mind** about what to make next.
+
+[See all six rounds](docs/loop.png)
+
+## Decisions behind it
+
+- **AI judges, code decides.** AI reads reviews and spots risks. Fixed rules make the final call, so every choice can be explained.
+- **It has to show its evidence.** Code checks that each complaint is really in the review it came from.
+- **It argues against itself.** Every pick has to face the strongest reason it could fail.
+- **Learning has limits.** Good sales can change what Scout prefers, but never its safety rules.
+- **People keep the important decisions.** Nothing gets made without approval.
 
 ## Try it
 
-You need Python 3.13. The demo is free, needs no AI key and works offline. Its AI replies were prepared in advance, but the scoring, checks and decisions run for real.
+You need Python 3.13. The demos are free, work offline and don't need an AI key.
 
 ```sh
 git clone https://github.com/cheyenne-bd/scout.git
@@ -25,82 +65,17 @@ cd scout
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
-python -m scout products --demo
-python -m scout themes --demo
-python -m scout loop --demo
+python -m scout products --demo   # What should we make?
+python -m scout themes --demo     # Which version comes next?
+python -m scout loop --demo       # Watch it learn
 ```
 
-To use real AI on the sample market, copy `.env.example` to `.env`, add an OpenAI API key and leave out `--demo` for `products` or `themes`. Each run has a limit of $1.50 in estimated costs.
+To use real AI on the sample markets, copy `.env.example` to `.env`, add an OpenAI API key and leave out `--demo` for `products` or `themes`. Each run has a limit of $1.50 in estimated costs.
 
-## Two jobs
+## What's real and what isn't
 
-| | `products` | `themes` |
-|---|---|---|
-| **Question** | What should we make? | Which version should come next? |
-| **How often** | Every month or two | Before each new product |
-| **Possible answers** | Make now, worth a new skill, watch, skip | Make now, watch, skip |
+The code and rules are real. **The markets, reviews and sales in this repo are invented**, and the demos use AI replies prepared in advance. The private project is planned to use licensed market data, which couldn't be shared here. The Amazon book is real, but it has no sales to report yet. So this shows how Scout works, not proof that its picks will sell.
 
-Scout works with a second agent, Creator, which makes the products. Scout knows what Creator can already do. It only suggests teaching Creator a **new skill** when that skill could lead to several products, not just one.
-
-## How it works
-
-1. **Scan.** Code compares every candidate's searches with recent months and with last year.
-2. **Open.** Scout reads the reviews of the most promising ones, then chooses what to open next.
-3. **Check.** Code confirms that each complaint is really in the review it came from.
-4. **Challenge.** Scout argues against its own picks.
-5. **Decide.** Fixed [rules](scout/signals.py) make the final call. The top pick gets a draft brief, which waits for a person to approve it.
-
-## How it learns
-
-Scout starts with a guess about how many sales each good sign adds. For example, if buyers keep complaining that the print is too small, a book with bigger print has a reason to exist. Scout first guesses that fixing complaints like this can add up to 8 sales in eight weeks. Then it corrects the guess using what really sold.
-
-`python -m scout loop --demo` plays six rounds. Scout never sees the sales of anything it didn't pick.
-
-![Six rounds of Scout predicting, selling and learning, with invented data](docs/loop.png)
-
-- **It says what it expects first**, so it can be wrong in a way you can measure.
-- **It explains each lesson in plain words**, such as "Fixing what buyers complain about seems to add about 16 sales. The first guess was 8."
-- **It learns slowly.** With fewer than five results, it says it's still guessing.
-- **Lessons can't break the rules.** A word search about a hit film might sell very well, but the film's owner has the rights to its characters. Scout skips it, whatever the sales say.
-
-Each brief includes its prediction. To teach Scout, add the prediction's `points` and the real sales to the history in a file like [creator.json](data/creator.json).
-
-**Does learning help?** A little. In 300 invented markets with random buyer tastes, predictions were about 25% closer and sales rose by about 2%. Scout sold more in 86 markets, less in 18 and the same in 196. The demo market was chosen because the change of mind is easy to see. Run `python -m evals.loop` to repeat this for free.
-
-## Choices worth explaining
-
-- **Popular isn't the same as promising.** Scout looks for growth, room for a newcomer and a problem buyers keep mentioning.
-- **It separates a trend from a moment.** Christmas and a two-week craze both look like growth. Scout tells them apart from a lasting rise.
-- **Most ideas should lose.** It rejects ideas that use someone else's characters, could give harmful advice or need lots of contact with buyers.
-- **It uses past results.** It won't suggest a theme that already failed, or repeat one that's already selling.
-- **AI judges, code decides.** AI reads reviews and spots risks. The points and rules are in code, so you can see why an idea won. A wrong AI judgment can still lead to a wrong decision.
-
-## How good is it?
-
-I tested Scout with real AI on three invented markets, three times each. One of the markets isn't in the demo.
-
-| Who chose | Good ideas found | Traps picked |
-|---|---|---|
-| Scout | 24 of 24 | 0 of 39 |
-| The same AI, asked one question | 24 of 24 | 0 of 39 |
-| Pick the bestsellers | 3 of 24 | 21 of 39 |
-
-**Scout beat picking what's popular, but tied with one well-written question.** That question included Scout's trend calculations and main rules. So on small markets the value seems to come from those, not from the extra research steps.
-
-In an earlier single round, the question left out most of those rules. It found 6 of 8 good ideas, while Scout found all 8.
-
-The test is probably too easy. I invented both the markets and the right answers, and each market has 12 candidates at most. The next test needs a much larger market with less obvious answers. Until then, what Scout's extra steps clearly add is a record: checked quotes, a reason for every rejection and a brief to approve.
-
-These live results are from before I added learning. The learning demo uses prepared AI replies.
-
-Full results are in [evals/RESULTS.md](evals/RESULTS.md). To repeat the test, run `python -m evals.run --live --yes`. Its limit is $8.10 in estimated costs, and the last run used about $1.41. Without `--live`, it's a free check that the parts work together.
-
-## Known limits
-
-- Recent reviews stand in for sales, which marketplaces rarely publish.
-- The starting points and pass mark are guesses. Real sales would be messier than the invented ones, and a handful of results can mislead.
-- Scout reads a data file. It doesn't collect market data itself.
-
-Run the tests with `python -m unittest`. Sample markets come from `python -m tools.make_sample`.
+I also tested it with real AI, including against simpler approaches. [Here's what I found and what I'd test next](evals/README.md).
 
 Built with [Claude Code](https://claude.com/claude-code).
